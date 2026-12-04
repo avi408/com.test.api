@@ -1858,3 +1858,91 @@
 2026-08-31 08:42:56,867 - api.client - INFO - Payload: {'title': 'PUT Replacement Title', 'body': 'PUT Replacement Body', 'userId': 1}
 2026-08-31 08:42:57,034 - api.client - INFO - Response: 200
 2026-08-31 08:42:57,034 - api.client - INFO - Response time: 0.167s
+2026-09-02 13:52:15,277 - api.client - INFO - POST https://jsonplaceholder.typicode.com/posts
+2026-09-02 13:52:15,277 - api.client - INFO - Payload: {'title': 'QA API Testing', 'body': 'Practicing POST API testing', 'userId': 1}
+2026-09-02 13:52:15,511 - api.client - INFO - Response: 201
+2026-09-02 13:52:15,511 - api.client - INFO - Response time: 0.234s
+2026-09-02 13:52:15,514 - api.client - INFO - POST https://jsonplaceholder.typicode.com/posts
+2026-09-02 13:52:15,514 - api.client - INFO - Payload: {'title': '', 'body': 'Practicing POST API testing', 'userId': 1}
+2026-09-02 13:52:15,909 - api.client - INFO - Response: 201
+2026-09-02 13:52:15,909 - api.client - INFO - Response time: 0.394s
+2026-09-02 13:52:15,915 - api.client - INFO - PUT https://jsonplaceholder.typicode.com/posts/1
+2026-09-02 13:52:15,916 - api.client - INFO - Payload: {'id': 1, 'title': 'Updated QA Test', 'body': 'Updated using PUT', 'userId': 1}
+2026-09-02 13:52:16,311 - api.client - INFO - Response: 200
+2026-09-02 13:52:16,312 - api.client - INFO - Response time: 0.395s
+2026-09-02 13:52:16,317 - api.client - INFO - PATCH https://jsonplaceholder.typicode.com/posts/1
+2026-09-02 13:52:16,318 - api.client - INFO - Payload: {'title': 'PATCH Updated Title'}
+2026-09-02 13:52:16,546 - api.client - INFO - Response: 200
+2026-09-02 13:52:16,547 - api.client - INFO - Response time: 0.228s
+2026-09-02 13:52:16,553 - api.client - INFO - DELETE https://jsonplaceholder.typicode.com/posts/1
+2026-09-02 13:52:16,845 - api.client - INFO - Response: 200
+2026-09-02 13:52:16,845 - api.client - INFO - Response time: 0.291s
+2026-09-02 13:52:16,851 - api.client - INFO - DELETE https://jsonplaceholder.typicode.com/posts/1
+2026-09-02 13:52:17,192 - api.client - INFO - Response: 200
+2026-09-02 13:52:17,193 - api.client - INFO - Response time: 0.341s
+2026-09-02 13:52:17,193 - api.client - INFO - GET https://jsonplaceholder.typicode.com/posts/1
+2026-09-02 13:52:17,322 - api.client - INFO - Response: 200
+2026-09-02 13:52:17,322 - api.client - INFO - Response time: 0.128s
+2026-09-02 13:52:17,685 - api.client - INFO - GET https://jsonplaceholder.typicode.com/users/1
+2026-09-02 13:52:17,830 - api.client - INFO - Response: 200
+2026-09-02 13:52:17,830 - api.client - INFO - Response time: 0.145s
+2026-09-02 13:52:17,833 - api.client - INFO - GET https://jsonplaceholder.typicode.com/users/2
+2026-09-02 13:52:17,988 - api.client - INFO - Response: 200
+2026-09-02 13:52:17,988 - api.client - INFO - Response time: 0.154s
+2026-09-02 13:52:17,993 - api.client - INFO - GET https://jsonplaceholder.typicode.com/users/3
+2026-09-02 13:52:18,135 - api.client - INFO - Response: 200
+2026-09-02 13:52:18,136 - api.client - INFO - Response time: 0.142s
+2026-09-02 13:52:18,138 - api.client - INFO - GET https://jsonplaceholder.typicode.com/users/4
+2026-09-02 13:52:18,564 - api.client - INFO - Response: 200
+2026-09-02 13:52:18,565 - api.client - INFO - Response time: 0.426s
+2026-09-02 13:52:18,570 - api.client - INFO - GET https://jsonplaceholder.typicode.com/users/5
+2026-09-02 13:52:18,731 - api.client - INFO - Response: 200
+2026-09-02 13:52:18,731 - api.client - INFO - Response time: 0.161s
+2026-09-02 13:52:18,736 - api.client - INFO - GET https://jsonplaceholder.typicode.com/users/1
+2026-09-02 13:52:18,876 - api.client - INFO - Response: 200
+2026-09-02 13:52:18,876 - api.client - INFO - Response time: 0.139s
+2026-09-02 13:52:18,880 - api.client - INFO - GET https://jsonplaceholder.typicode.com/users/1
+2026-09-02 13:52:18,977 - api.client - INFO - Response: 200
+2026-09-02 13:52:18,978 - api.client - INFO - Response time: 0.097s
+2026-09-02 13:52:18,980 - api.client - INFO - GET https://jsonplaceholder.typicode.com/users/1
+2026-09-02 13:52:19,126 - api.client - INFO - Response: 200
+2026-09-02 13:52:19,126 - api.client - INFO - Response time: 0.146s
+2026-09-02 13:52:19,131 - api.client - INFO - GET https://jsonplaceholder.typicode.com/users/1
+2026-09-02 13:52:19,281 - api.client - INFO - Response: 200
+2026-09-02 13:52:19,281 - api.client - INFO - Response time: 0.149s
+2026-09-02 13:52:19,284 - api.client - INFO - POST https://jsonplaceholder.typicode.com/posts
+2026-09-02 13:52:19,284 - api.client - INFO - Payload: {'title': 'QA API Testing', 'body': 'Practicing POST API testing', 'userId': 1}
+2026-09-02 13:52:19,512 - api.client - INFO - Response: 201
+2026-09-02 13:52:19,513 - api.client - INFO - Response time: 0.228s
+2026-09-02 13:52:19,518 - api.client - INFO - GET https://jsonplaceholder.typicode.com/users/1
+2026-09-02 13:52:19,640 - api.client - INFO - Response: 200
+2026-09-02 13:52:19,640 - api.client - INFO - Response time: 0.121s
+2026-09-02 13:52:19,642 - api.client - INFO - GET https://jsonplaceholder.typicode.com/posts
+2026-09-02 13:52:19,643 - api.client - INFO - Params: {'userId': 1}
+2026-09-02 13:52:19,745 - api.client - INFO - Response: 200
+2026-09-02 13:52:19,745 - api.client - INFO - Response time: 0.102s
+2026-09-02 13:52:19,748 - api.client - INFO - GET https://jsonplaceholder.typicode.com/posts
+2026-09-02 13:52:19,748 - api.client - INFO - Params: {'userId': 999}
+2026-09-02 13:52:20,202 - api.client - INFO - Response: 200
+2026-09-02 13:52:20,202 - api.client - INFO - Response time: 0.454s
+2026-09-02 13:52:20,208 - api.client - INFO - GET https://jsonplaceholder.typicode.com/users/0
+2026-09-02 13:52:20,619 - api.client - INFO - Response: 404
+2026-09-02 13:52:20,620 - api.client - INFO - Response time: 0.411s
+2026-09-02 13:52:20,627 - api.client - INFO - GET https://jsonplaceholder.typicode.com/users/-1
+2026-09-02 13:52:21,134 - api.client - INFO - Response: 404
+2026-09-02 13:52:21,134 - api.client - INFO - Response time: 0.506s
+2026-09-02 13:52:21,140 - api.client - INFO - GET https://jsonplaceholder.typicode.com/users/9999
+2026-09-02 13:52:21,468 - api.client - INFO - Response: 404
+2026-09-02 13:52:21,468 - api.client - INFO - Response time: 0.327s
+2026-09-02 13:52:21,474 - api.client - INFO - POST https://jsonplaceholder.typicode.com/posts
+2026-09-02 13:52:21,474 - api.client - INFO - Payload: {'title': 'QA API Testing', 'body': 'Practicing POST API testing', 'userId': 1}
+2026-09-02 13:52:21,778 - api.client - INFO - Response: 201
+2026-09-02 13:52:21,778 - api.client - INFO - Response time: 0.304s
+2026-09-02 13:52:21,784 - api.client - INFO - PATCH https://jsonplaceholder.typicode.com/posts/1
+2026-09-02 13:52:21,784 - api.client - INFO - Payload: {'title': 'PATCH Updated Title'}
+2026-09-02 13:52:21,960 - api.client - INFO - Response: 200
+2026-09-02 13:52:21,960 - api.client - INFO - Response time: 0.175s
+2026-09-02 13:52:21,966 - api.client - INFO - PUT https://jsonplaceholder.typicode.com/posts/1
+2026-09-02 13:52:21,967 - api.client - INFO - Payload: {'title': 'PUT Replacement Title', 'body': 'PUT Replacement Body', 'userId': 1}
+2026-09-02 13:52:22,262 - api.client - INFO - Response: 200
+2026-09-02 13:52:22,262 - api.client - INFO - Response time: 0.295s

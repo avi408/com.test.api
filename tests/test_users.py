@@ -151,6 +151,8 @@ def test_get_user_authorization_header(api_client):
 
     assert authorization == f"Bearer {AUTH_TOKEN}"
 
+    #This is a comment
+
 def test_get_posts_by_user_id(api_client):
     response = api_client.get_posts(
         {"userId": 1}
